@@ -1,0 +1,107 @@
+<svg width="524pt" height="434pt"
+ viewBox="0.00 0.00 524.18 433.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 417.84)">
+<polygon fill="#f8fafc" stroke="transparent" points="-15.84,15.84 -15.84,-417.84 508.34,-417.84 508.34,15.84 -15.84,15.84"/>
+<!-- R -->
+<g id="node1" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M334,-402C334,-402 231,-402 231,-402 225,-402 219,-396 219,-390 219,-390 219,-376 219,-376 219,-370 225,-364 231,-364 231,-364 334,-364 334,-364 340,-364 346,-370 346,-376 346,-376 346,-390 346,-390 346,-396 340,-402 334,-402"/>
+<text text-anchor="middle" x="282.5" y="-386.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Requirements and</text>
+<text text-anchor="middle" x="282.5" y="-373.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">allowed scope</text>
+</g>
+<!-- W -->
+<g id="node2" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M279.5,-337C279.5,-337 203.5,-337 203.5,-337 197.5,-337 191.5,-331 191.5,-325 191.5,-325 191.5,-313 191.5,-313 191.5,-307 197.5,-301 203.5,-301 203.5,-301 279.5,-301 279.5,-301 285.5,-301 291.5,-307 291.5,-313 291.5,-313 291.5,-325 291.5,-325 291.5,-331 285.5,-337 279.5,-337"/>
+<text text-anchor="middle" x="241.5" y="-315.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Model worker</text>
+</g>
+<!-- R&#45;&gt;W -->
+<g id="edge1" class="edge">
+<path fill="none" stroke="#475569" d="M270.42,-363.73C266.15,-357.28 261.29,-349.93 256.8,-343.13"/>
+<polygon fill="#475569" stroke="#475569" points="258.7,-341.56 252.79,-337.08 254.61,-344.27 258.7,-341.56"/>
+</g>
+<!-- T -->
+<g id="node3" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M388,-288C388,-288 263,-288 263,-288 257,-288 251,-282 251,-276 251,-276 251,-262 251,-262 251,-256 257,-250 263,-250 263,-250 388,-250 388,-250 394,-250 400,-256 400,-262 400,-262 400,-276 400,-276 400,-282 394,-288 388,-288"/>
+<text text-anchor="middle" x="325.5" y="-272.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Protected acceptance</text>
+<text text-anchor="middle" x="325.5" y="-259.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">checks</text>
+</g>
+<!-- R&#45;&gt;T -->
+<g id="edge2" class="edge">
+<path fill="none" stroke="#475569" d="M289.6,-363.51C296.8,-344.75 307.99,-315.61 315.96,-294.84"/>
+<polygon fill="#475569" stroke="#475569" points="318.31,-295.56 318.53,-288.15 313.74,-293.81 318.31,-295.56"/>
+</g>
+<!-- C -->
+<g id="node4" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M290,-237C290,-237 173,-237 173,-237 167,-237 161,-231 161,-225 161,-225 161,-213 161,-213 161,-207 167,-201 173,-201 173,-201 290,-201 290,-201 296,-201 302,-207 302,-213 302,-213 302,-225 302,-225 302,-231 296,-237 290,-237"/>
+<text text-anchor="middle" x="231.5" y="-215.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Versioned candidate</text>
+</g>
+<!-- W&#45;&gt;C -->
+<g id="edge3" class="edge">
+<path fill="none" stroke="#475569" d="M239.76,-300.93C238.16,-285.29 235.78,-261.95 233.99,-244.36"/>
+<polygon fill="#475569" stroke="#475569" points="236.4,-243.92 233.26,-237.2 231.53,-244.42 236.4,-243.92"/>
+</g>
+<!-- V -->
+<g id="node5" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M346,-174C346,-174 213,-174 213,-174 207,-174 201,-168 201,-162 201,-162 201,-150 201,-150 201,-144 207,-138 213,-138 213,-138 346,-138 346,-138 352,-138 358,-144 358,-150 358,-150 358,-162 358,-162 358,-168 352,-174 346,-174"/>
+<text text-anchor="middle" x="279.5" y="-152.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Supervisor runs checks</text>
+</g>
+<!-- T&#45;&gt;V -->
+<g id="edge5" class="edge">
+<path fill="none" stroke="#475569" d="M323.39,-249.76C321.33,-235.93 317.45,-216.69 310.5,-201 307.25,-193.67 302.71,-186.32 298.09,-179.78"/>
+<polygon fill="#475569" stroke="#475569" points="299.98,-178.22 293.87,-174.02 296.03,-181.11 299.98,-178.22"/>
+</g>
+<!-- C&#45;&gt;V -->
+<g id="edge4" class="edge">
+<path fill="none" stroke="#475569" d="M245.13,-200.68C250.24,-194.19 256.12,-186.71 261.57,-179.79"/>
+<polygon fill="#475569" stroke="#475569" points="263.6,-181.17 266.01,-174.15 259.75,-178.14 263.6,-181.17"/>
+</g>
+<!-- G -->
+<g id="node6" class="node">
+<path fill="#d9f99d" stroke="#475569" d="M267.61,-109.4C267.61,-109.4 157.6,-94.6 157.6,-94.6 151.65,-93.8 151.65,-92.2 157.6,-91.4 157.6,-91.4 267.61,-76.6 267.61,-76.6 273.55,-75.8 285.45,-75.8 291.39,-76.6 291.39,-76.6 401.4,-91.4 401.4,-91.4 407.35,-92.2 407.35,-93.8 401.4,-94.6 401.4,-94.6 291.39,-109.4 291.39,-109.4 285.45,-110.2 273.55,-110.2 267.61,-109.4"/>
+<text text-anchor="middle" x="279.5" y="-89.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Evidence sufficient?</text>
+</g>
+<!-- V&#45;&gt;G -->
+<g id="edge6" class="edge">
+<path fill="none" stroke="#475569" d="M279.5,-137.68C279.5,-131.71 279.5,-124.9 279.5,-118.46"/>
+<polygon fill="#475569" stroke="#475569" points="281.95,-118.15 279.5,-111.15 277.05,-118.15 281.95,-118.15"/>
+</g>
+<!-- P -->
+<g id="node7" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M135,-37C135,-37 12,-37 12,-37 6,-37 0,-31 0,-25 0,-25 0,-13 0,-13 0,-7 6,-1 12,-1 12,-1 135,-1 135,-1 141,-1 147,-7 147,-13 147,-13 147,-25 147,-25 147,-31 141,-37 135,-37"/>
+<text text-anchor="middle" x="73.5" y="-15.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Eligible for promotion</text>
+</g>
+<!-- G&#45;&gt;P -->
+<g id="edge7" class="edge">
+<path fill="none" stroke="#475569" d="M244.09,-79.62C212.47,-68.57 165.63,-52.2 129.02,-39.41"/>
+<polygon fill="#475569" stroke="#475569" points="129.73,-37.06 122.32,-37.06 128.11,-41.68 129.73,-37.06"/>
+<text text-anchor="middle" x="200.5" y="-54" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#334155">Pass</text>
+</g>
+<!-- F -->
+<g id="node8" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M309,-37C309,-37 176,-37 176,-37 170,-37 164,-31 164,-25 164,-25 164,-13 164,-13 164,-7 170,-1 176,-1 176,-1 309,-1 309,-1 315,-1 321,-7 321,-13 321,-13 321,-25 321,-25 321,-31 315,-37 309,-37"/>
+<text text-anchor="middle" x="242.5" y="-15.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Bounded repair or stop</text>
+</g>
+<!-- G&#45;&gt;F -->
+<g id="edge8" class="edge">
+<path fill="none" stroke="#475569" d="M271.29,-76.02C266.39,-66.48 260.07,-54.2 254.61,-43.56"/>
+<polygon fill="#475569" stroke="#475569" points="256.71,-42.3 251.33,-37.19 252.35,-44.54 256.71,-42.3"/>
+<text text-anchor="middle" x="272" y="-54" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#334155">Fail</text>
+</g>
+<!-- A -->
+<g id="node9" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M480.5,-38C480.5,-38 350.5,-38 350.5,-38 344.5,-38 338.5,-32 338.5,-26 338.5,-26 338.5,-12 338.5,-12 338.5,-6 344.5,0 350.5,0 350.5,0 480.5,0 480.5,0 486.5,0 492.5,-6 492.5,-12 492.5,-12 492.5,-26 492.5,-26 492.5,-32 486.5,-38 480.5,-38"/>
+<text text-anchor="middle" x="415.5" y="-22.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Independent review or</text>
+<text text-anchor="middle" x="415.5" y="-9.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">audit</text>
+</g>
+<!-- G&#45;&gt;A -->
+<g id="edge9" class="edge">
+<path fill="none" stroke="#475569" d="M297.72,-77.1C308.55,-68.71 322.8,-58.46 336.5,-51 343.14,-47.38 350.29,-43.97 357.48,-40.83"/>
+<polygon fill="#475569" stroke="#475569" points="358.6,-43.02 364.08,-38.02 356.68,-38.51 358.6,-43.02"/>
+<text text-anchor="middle" x="360.5" y="-54" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#334155">Uncertain</text>
+</g>
+<!-- A&#45;&gt;G -->
+<g id="edge10" class="edge">
+<path fill="none" stroke="#475569" d="M405.85,-38.14C400.56,-46.5 393.29,-55.9 384.5,-62 372.52,-70.31 358.26,-76.34 344.17,-80.7"/>
+<polygon fill="#475569" stroke="#475569" points="343.31,-78.4 337.28,-82.71 344.69,-83.1 343.31,-78.4"/>
+</g>
+</g>
+</svg>

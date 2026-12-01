@@ -1,0 +1,72 @@
+<svg width="426pt" height="253pt"
+ viewBox="0.00 0.00 426.18 252.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 236.84)">
+<polygon fill="#f8fafc" stroke="transparent" points="-15.84,15.84 -15.84,-236.84 410.34,-236.84 410.34,15.84 -15.84,15.84"/>
+<!-- R -->
+<g id="node1" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M234,-221C234,-221 160,-221 160,-221 154,-221 148,-215 148,-209 148,-209 148,-195 148,-195 148,-189 154,-183 160,-183 160,-183 234,-183 234,-183 240,-183 246,-189 246,-195 246,-195 246,-209 246,-209 246,-215 240,-221 234,-221"/>
+<text text-anchor="middle" x="197" y="-205.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Authoritative</text>
+<text text-anchor="middle" x="197" y="-192.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">requirements</text>
+</g>
+<!-- I -->
+<g id="node2" class="node">
+<path fill="#752b35" stroke="#a14552" d="M233.5,-158C233.5,-158 160.5,-158 160.5,-158 154.5,-158 148.5,-152 148.5,-146 148.5,-146 148.5,-134 148.5,-134 148.5,-128 154.5,-122 160.5,-122 160.5,-122 233.5,-122 233.5,-122 239.5,-122 245.5,-128 245.5,-134 245.5,-134 245.5,-146 245.5,-146 245.5,-152 239.5,-158 233.5,-158"/>
+<text text-anchor="middle" x="197" y="-136.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#ffffff">Implementer</text>
+</g>
+<!-- R&#45;&gt;I -->
+<g id="edge1" class="edge">
+<path fill="none" stroke="#475569" d="M197,-183C197,-177.46 197,-171.28 197,-165.39"/>
+<polygon fill="#475569" stroke="#475569" points="199.45,-165.17 197,-158.17 194.55,-165.17 199.45,-165.17"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M102,-97C102,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 102,-61 102,-61 108,-61 114,-67 114,-73 114,-73 114,-85 114,-85 114,-91 108,-97 102,-97"/>
+<text text-anchor="middle" x="57" y="-75.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Implementation</text>
+</g>
+<!-- I&#45;&gt;C -->
+<g id="edge2" class="edge">
+<path fill="none" stroke="#475569" d="M156.51,-121.93C140.11,-115.02 121.07,-107 104.06,-99.83"/>
+<polygon fill="#475569" stroke="#475569" points="104.8,-97.49 97.4,-97.03 102.9,-102 104.8,-97.49"/>
+</g>
+<!-- T -->
+<g id="node4" class="node">
+<path fill="#752b35" stroke="#a14552" d="M250.5,-97C250.5,-97 143.5,-97 143.5,-97 137.5,-97 131.5,-91 131.5,-85 131.5,-85 131.5,-73 131.5,-73 131.5,-67 137.5,-61 143.5,-61 143.5,-61 250.5,-61 250.5,-61 256.5,-61 262.5,-67 262.5,-73 262.5,-73 262.5,-85 262.5,-85 262.5,-91 256.5,-97 250.5,-97"/>
+<text text-anchor="middle" x="197" y="-75.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#ffffff">Self&#45;authored tests</text>
+</g>
+<!-- I&#45;&gt;T -->
+<g id="edge3" class="edge">
+<path fill="none" stroke="#475569" d="M197,-121.93C197,-116.48 197,-110.33 197,-104.45"/>
+<polygon fill="#475569" stroke="#475569" points="199.45,-104.23 197,-97.23 194.55,-104.23 199.45,-104.23"/>
+</g>
+<!-- S -->
+<g id="node5" class="node">
+<path fill="#752b35" stroke="#a14552" d="M382.5,-97C382.5,-97 291.5,-97 291.5,-97 285.5,-97 279.5,-91 279.5,-85 279.5,-85 279.5,-73 279.5,-73 279.5,-67 285.5,-61 291.5,-61 291.5,-61 382.5,-61 382.5,-61 388.5,-61 394.5,-67 394.5,-73 394.5,-73 394.5,-85 394.5,-85 394.5,-91 388.5,-97 382.5,-97"/>
+<text text-anchor="middle" x="337" y="-75.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#ffffff">Self&#45;assessment</text>
+</g>
+<!-- I&#45;&gt;S -->
+<g id="edge4" class="edge">
+<path fill="none" stroke="#475569" d="M237.49,-121.93C253.89,-115.02 272.93,-107 289.94,-99.83"/>
+<polygon fill="#475569" stroke="#475569" points="291.1,-102 296.6,-97.03 289.2,-97.49 291.1,-102"/>
+</g>
+<!-- V -->
+<g id="node6" class="node">
+<path fill="#752b35" stroke="#a14552" d="M254.5,-36C254.5,-36 139.5,-36 139.5,-36 133.5,-36 127.5,-30 127.5,-24 127.5,-24 127.5,-12 127.5,-12 127.5,-6 133.5,0 139.5,0 139.5,0 254.5,0 254.5,0 260.5,0 266.5,-6 266.5,-12 266.5,-12 266.5,-24 266.5,-24 266.5,-30 260.5,-36 254.5,-36"/>
+<text text-anchor="middle" x="197" y="-14.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#ffffff">Completion decision</text>
+</g>
+<!-- C&#45;&gt;V -->
+<g id="edge5" class="edge">
+<path fill="none" stroke="#475569" d="M97.49,-60.93C113.89,-54.02 132.93,-46 149.94,-38.83"/>
+<polygon fill="#475569" stroke="#475569" points="151.1,-41 156.6,-36.03 149.2,-36.49 151.1,-41"/>
+</g>
+<!-- T&#45;&gt;V -->
+<g id="edge6" class="edge">
+<path fill="none" stroke="#475569" d="M197,-60.93C197,-55.48 197,-49.33 197,-43.45"/>
+<polygon fill="#475569" stroke="#475569" points="199.45,-43.23 197,-36.23 194.55,-43.23 199.45,-43.23"/>
+</g>
+<!-- S&#45;&gt;V -->
+<g id="edge7" class="edge">
+<path fill="none" stroke="#475569" d="M296.51,-60.93C280.11,-54.02 261.07,-46 244.06,-38.83"/>
+<polygon fill="#475569" stroke="#475569" points="244.8,-36.49 237.4,-36.03 242.9,-41 244.8,-36.49"/>
+</g>
+</g>
+</svg>

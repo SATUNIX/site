@@ -1,0 +1,149 @@
+<svg width="507pt" height="527pt"
+ viewBox="0.00 0.00 507.18 526.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 510.84)">
+<polygon fill="#f8fafc" stroke="transparent" points="-15.84,15.84 -15.84,-510.84 491.34,-510.84 491.34,15.84 -15.84,15.84"/>
+<!-- S -->
+<g id="node1" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M162.5,-495C162.5,-495 91.5,-495 91.5,-495 85.5,-495 79.5,-489 79.5,-483 79.5,-483 79.5,-471 79.5,-471 79.5,-465 85.5,-459 91.5,-459 91.5,-459 162.5,-459 162.5,-459 168.5,-459 174.5,-465 174.5,-471 174.5,-471 174.5,-483 174.5,-483 174.5,-489 168.5,-495 162.5,-495"/>
+<text text-anchor="middle" x="127" y="-473.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Specification</text>
+</g>
+<!-- A -->
+<g id="node2" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M156,-432C156,-432 12,-432 12,-432 6,-432 0,-426 0,-420 0,-420 0,-406 0,-406 0,-400 6,-394 12,-394 12,-394 156,-394 156,-394 162,-394 168,-400 168,-406 168,-406 168,-420 168,-420 168,-426 162,-432 156,-432"/>
+<text text-anchor="middle" x="84" y="-416.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Reviewer A: independent</text>
+<text text-anchor="middle" x="84" y="-403.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">discovery</text>
+</g>
+<!-- S&#45;&gt;A -->
+<g id="edge1" class="edge">
+<path fill="none" stroke="#475569" d="M115.02,-458.73C110.61,-452.37 105.52,-445.03 100.76,-438.17"/>
+<polygon fill="#475569" stroke="#475569" points="102.52,-436.4 96.51,-432.04 98.49,-439.19 102.52,-436.4"/>
+</g>
+<!-- B -->
+<g id="node3" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M341,-432C341,-432 197,-432 197,-432 191,-432 185,-426 185,-420 185,-420 185,-406 185,-406 185,-400 191,-394 197,-394 197,-394 341,-394 341,-394 347,-394 353,-400 353,-406 353,-406 353,-420 353,-420 353,-426 347,-432 341,-432"/>
+<text text-anchor="middle" x="269" y="-416.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Reviewer B: independent</text>
+<text text-anchor="middle" x="269" y="-403.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">discovery</text>
+</g>
+<!-- S&#45;&gt;B -->
+<g id="edge2" class="edge">
+<path fill="none" stroke="#475569" d="M166.18,-458.89C183.14,-451.49 203.16,-442.75 221,-434.96"/>
+<polygon fill="#475569" stroke="#475569" points="222.03,-437.18 227.47,-432.13 220.07,-432.69 222.03,-437.18"/>
+</g>
+<!-- L -->
+<g id="node5" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M328.5,-367C328.5,-367 209.5,-367 209.5,-367 203.5,-367 197.5,-361 197.5,-355 197.5,-355 197.5,-341 197.5,-341 197.5,-335 203.5,-329 209.5,-329 209.5,-329 328.5,-329 328.5,-329 334.5,-329 340.5,-335 340.5,-341 340.5,-341 340.5,-355 340.5,-355 340.5,-361 334.5,-367 328.5,-367"/>
+<text text-anchor="middle" x="269" y="-351.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Freeze initial findings</text>
+<text text-anchor="middle" x="269" y="-338.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">and evidence</text>
+</g>
+<!-- A&#45;&gt;L -->
+<g id="edge5" class="edge">
+<path fill="none" stroke="#475569" d="M137.01,-393.95C159.56,-386.27 185.96,-377.28 209.2,-369.37"/>
+<polygon fill="#475569" stroke="#475569" points="210.14,-371.63 215.98,-367.06 208.56,-366.99 210.14,-371.63"/>
+</g>
+<!-- B&#45;&gt;L -->
+<g id="edge6" class="edge">
+<path fill="none" stroke="#475569" d="M269,-393.78C269,-387.82 269,-381.09 269,-374.69"/>
+<polygon fill="#475569" stroke="#475569" points="271.45,-374.4 269,-367.4 266.55,-374.4 271.45,-374.4"/>
+</g>
+<!-- C -->
+<g id="node4" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M320.5,-495C320.5,-495 217.5,-495 217.5,-495 211.5,-495 205.5,-489 205.5,-483 205.5,-483 205.5,-471 205.5,-471 205.5,-465 211.5,-459 217.5,-459 217.5,-459 320.5,-459 320.5,-459 326.5,-459 332.5,-465 332.5,-471 332.5,-471 332.5,-483 332.5,-483 332.5,-489 326.5,-495 320.5,-495"/>
+<text text-anchor="middle" x="269" y="-473.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Candidate artifact</text>
+</g>
+<!-- C&#45;&gt;A -->
+<g id="edge3" class="edge">
+<path fill="none" stroke="#475569" d="M217.96,-458.89C195.28,-451.29 168.4,-442.29 144.7,-434.34"/>
+<polygon fill="#475569" stroke="#475569" points="145.2,-431.93 137.78,-432.02 143.64,-436.57 145.2,-431.93"/>
+</g>
+<!-- C&#45;&gt;B -->
+<g id="edge4" class="edge">
+<path fill="none" stroke="#475569" d="M269,-458.73C269,-452.75 269,-445.93 269,-439.44"/>
+<polygon fill="#475569" stroke="#475569" points="271.45,-439.04 269,-432.04 266.55,-439.04 271.45,-439.04"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M407,-302C407,-302 307,-302 307,-302 301,-302 295,-296 295,-290 295,-290 295,-278 295,-278 295,-272 301,-266 307,-266 307,-266 407,-266 407,-266 413,-266 419,-272 419,-278 419,-278 419,-290 419,-290 419,-296 413,-302 407,-302"/>
+<text text-anchor="middle" x="357" y="-280.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Refutation agents</text>
+</g>
+<!-- C&#45;&gt;F -->
+<g id="edge8" class="edge">
+<path fill="none" stroke="#475569" d="M330.55,-458.84C343,-452.45 354.55,-443.77 362,-432 385.78,-394.45 374.91,-340.01 365.52,-309"/>
+<polygon fill="#475569" stroke="#475569" points="367.76,-307.95 363.31,-302.02 363.08,-309.43 367.76,-307.95"/>
+</g>
+<!-- L&#45;&gt;F -->
+<g id="edge7" class="edge">
+<path fill="none" stroke="#475569" d="M294.93,-328.73C304.93,-321.69 316.44,-313.58 326.81,-306.27"/>
+<polygon fill="#475569" stroke="#475569" points="328.45,-308.11 332.76,-302.08 325.63,-304.1 328.45,-308.11"/>
+</g>
+<!-- J -->
+<g id="node8" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M311.5,-174C311.5,-174 248.5,-174 248.5,-174 242.5,-174 236.5,-168 236.5,-162 236.5,-162 236.5,-150 236.5,-150 236.5,-144 242.5,-138 248.5,-138 248.5,-138 311.5,-138 311.5,-138 317.5,-138 323.5,-144 323.5,-150 323.5,-150 323.5,-162 323.5,-162 323.5,-168 317.5,-174 311.5,-174"/>
+<text text-anchor="middle" x="280" y="-152.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Adjudicator</text>
+</g>
+<!-- L&#45;&gt;J -->
+<g id="edge10" class="edge">
+<path fill="none" stroke="#475569" d="M270.05,-328.78C272.05,-294.39 276.36,-219.88 278.59,-181.28"/>
+<polygon fill="#475569" stroke="#475569" points="281.05,-181.19 279.01,-174.06 276.16,-180.91 281.05,-181.19"/>
+</g>
+<!-- E -->
+<g id="node7" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M407,-239C407,-239 307,-239 307,-239 301,-239 295,-233 295,-227 295,-227 295,-213 295,-213 295,-207 301,-201 307,-201 307,-201 407,-201 407,-201 413,-201 419,-207 419,-213 419,-213 419,-227 419,-227 419,-233 413,-239 407,-239"/>
+<text text-anchor="middle" x="357" y="-223.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Reproduction and</text>
+<text text-anchor="middle" x="357" y="-210.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">counterevidence</text>
+</g>
+<!-- F&#45;&gt;E -->
+<g id="edge9" class="edge">
+<path fill="none" stroke="#475569" d="M357,-265.73C357,-259.75 357,-252.93 357,-246.44"/>
+<polygon fill="#475569" stroke="#475569" points="359.45,-246.04 357,-239.04 354.55,-246.04 359.45,-246.04"/>
+</g>
+<!-- E&#45;&gt;J -->
+<g id="edge11" class="edge">
+<path fill="none" stroke="#475569" d="M334.31,-200.73C325.64,-193.75 315.68,-185.73 306.67,-178.48"/>
+<polygon fill="#475569" stroke="#475569" points="308.19,-176.56 301.21,-174.08 305.12,-180.37 308.19,-176.56"/>
+</g>
+<!-- K -->
+<g id="node9" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M193.5,-101C193.5,-101 94.5,-101 94.5,-101 88.5,-101 82.5,-95 82.5,-89 82.5,-89 82.5,-77 82.5,-77 82.5,-71 88.5,-65 94.5,-65 94.5,-65 193.5,-65 193.5,-65 199.5,-65 205.5,-71 205.5,-77 205.5,-77 205.5,-89 205.5,-89 205.5,-95 199.5,-101 193.5,-101"/>
+<text text-anchor="middle" x="144" y="-79.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Confirmed defect</text>
+</g>
+<!-- J&#45;&gt;K -->
+<g id="edge12" class="edge">
+<path fill="none" stroke="#475569" d="M247.42,-137.99C228.14,-127.92 203.58,-115.1 183.23,-104.48"/>
+<polygon fill="#475569" stroke="#475569" points="184.12,-102.18 176.78,-101.11 181.85,-106.53 184.12,-102.18"/>
+<text text-anchor="middle" x="245" y="-117" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#334155">Supported</text>
+</g>
+<!-- M -->
+<g id="node10" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M325.5,-101C325.5,-101 234.5,-101 234.5,-101 228.5,-101 222.5,-95 222.5,-89 222.5,-89 222.5,-77 222.5,-77 222.5,-71 228.5,-65 234.5,-65 234.5,-65 325.5,-65 325.5,-65 331.5,-65 337.5,-71 337.5,-77 337.5,-77 337.5,-89 337.5,-89 337.5,-95 331.5,-101 325.5,-101"/>
+<text text-anchor="middle" x="280" y="-79.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Rejected finding</text>
+</g>
+<!-- J&#45;&gt;M -->
+<g id="edge13" class="edge">
+<path fill="none" stroke="#475569" d="M280,-137.81C280,-128.92 280,-117.91 280,-108.17"/>
+<polygon fill="#475569" stroke="#475569" points="282.45,-108.03 280,-101.03 277.55,-108.03 282.45,-108.03"/>
+<text text-anchor="middle" x="299.5" y="-117" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#334155">Refuted</text>
+</g>
+<!-- N -->
+<g id="node11" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M463.5,-101C463.5,-101 366.5,-101 366.5,-101 360.5,-101 354.5,-95 354.5,-89 354.5,-89 354.5,-77 354.5,-77 354.5,-71 360.5,-65 366.5,-65 366.5,-65 463.5,-65 463.5,-65 469.5,-65 475.5,-71 475.5,-77 475.5,-77 475.5,-89 475.5,-89 475.5,-95 469.5,-101 463.5,-101"/>
+<text text-anchor="middle" x="415" y="-79.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Unresolved claim</text>
+</g>
+<!-- J&#45;&gt;N -->
+<g id="edge14" class="edge">
+<path fill="none" stroke="#475569" d="M312.34,-137.99C331.48,-127.92 355.86,-115.1 376.06,-104.48"/>
+<polygon fill="#475569" stroke="#475569" points="377.41,-106.54 382.46,-101.11 375.12,-102.2 377.41,-106.54"/>
+<text text-anchor="middle" x="406" y="-117" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#334155">Insufficient evidence</text>
+</g>
+<!-- O -->
+<g id="node12" class="node">
+<path fill="#e2e8f0" stroke="#475569" d="M203,-38C203,-38 85,-38 85,-38 79,-38 73,-32 73,-26 73,-26 73,-12 73,-12 73,-6 79,0 85,0 85,0 203,0 203,0 209,0 215,-6 215,-12 215,-12 215,-26 215,-26 215,-32 209,-38 203,-38"/>
+<text text-anchor="middle" x="144" y="-22.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">Remediate and</text>
+<text text-anchor="middle" x="144" y="-9.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#0f172a">independently retest</text>
+</g>
+<!-- K&#45;&gt;O -->
+<g id="edge15" class="edge">
+<path fill="none" stroke="#475569" d="M144,-64.73C144,-58.75 144,-51.93 144,-45.44"/>
+<polygon fill="#475569" stroke="#475569" points="146.45,-45.04 144,-38.04 141.55,-45.04 146.45,-45.04"/>
+</g>
+</g>
+</svg>
