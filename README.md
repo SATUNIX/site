@@ -41,7 +41,7 @@ The animation engine is written from scratch, framework-free and unit tested, sh
 
 ## Quick start
 
-Requires Node 22.11 or newer (`.nvmrc` pins 26).
+Requires Node 22.23.4 or newer (`.nvmrc` pins 26).
 
 ```sh
 npm ci
